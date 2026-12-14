@@ -1,0 +1,3 @@
+# Backend AI
+
+`mock-backend.mjs` là backend mặc định và chạy offline. `ollama-backend.mjs` là adapter tùy chọn qua loopback với profile mặc định `qwen3:4b-instruct`. Host có thể chọn một tag đã khai báo qua `PERSONAL_AGENT_OLLAMA_MODEL`. Doctor và các adapter dùng chung danh sách. Intent PC, suy luận chẩn đoán, chọn đoạn trích và backend repository dùng cùng transport kiểm RAM và metadata loopback. Mỗi lượt chọn đoạn trích chỉ nhận ID đã cấp trong payload. Core cấp danh mục thao tác chỉ đọc và kiểm tra từng đề xuất. Công cụ phân tích repository chạy offline và độc lập với adapter. Giữ cấu hình riêng, thông tin xác thực và model weights bên ngoài Git.

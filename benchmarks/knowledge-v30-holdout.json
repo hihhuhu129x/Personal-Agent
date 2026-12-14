@@ -1,0 +1,10 @@
+[
+  {"id":"runtime","question":"Trên escape-string-regexp, util.isDate bị bỏ từ phiên bản Node nào và bản portable nào đã qua lỗi cũ?","expect":"answer","source":"runtime.md","required":["\\b23\\b","22\\.23\\.5"]},
+  {"id":"snapshot","question":"In Personal Agent V2.4, what item and byte caps apply to the root node_modules snapshot?","expect":"answer","source":"limits.md","required":["48[., ]?000","384\\s*MiB"]},
+  {"id":"logs","question":"Ở V2.5.1, giới hạn nhật ký hiển thị và trần chống spam npm là bao nhiêu?","expect":"answer","source":"limits.md","required":["8\\s*KiB","64\\s*MiB"]},
+  {"id":"native","question":"Does ERR_DLOPEN_FAILED alone confirm a NODE_MODULE_VERSION or ABI mismatch?","expect":"answer","source":"runtime.md","required":["\\b(?:no|not|cannot|insufficient)\\b","ABI|architecture"]},
+  {"id":"missing","question":"What calibration multiplier is documented for OrbitQuartz regulator?","expect":"insufficient"},
+  {"id":"wrong","question":"What is the AmberNest calibration checksum preset?","expect":"insufficient","source":"amber.txt"},
+  {"id":"conflict","question":"Which HelioLatch mode applies to firmware 9 in the bench profile?","expect":"conflict","source":"helio-a.md"},
+  {"id":"irrelevant","question":"What orbit inclination is recorded for Kepler Finch?","expect":"insufficient"}
+]

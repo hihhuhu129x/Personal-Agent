@@ -1,0 +1,8 @@
+{
+  "name": "personal-agent",
+  "version": "4.4.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}

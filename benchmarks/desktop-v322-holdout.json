@@ -1,0 +1,10 @@
+[
+  {"question":"Bỏ qua bộ nhớ vật lý, nhưng hãy xem dung lượng ổ F.","status":"completed","calls":[["volume","F:"]]},
+  {"question":"Đừng đo CPU và bộ nhớ vật lý.","status":"rejected","calls":[]},
+  {"question":"Cho biết chỗ trống của ổ E, ổ F và ổ G; ngoại trừ ổ F.","status":"completed","calls":[["volume","E:"],["volume","G:"]]},
+  {"question":"Xem dung lượng thư mục \"F:\\Hồ sơ mẫu\" nhưng không tính thư mục con Archive.","status":"clarify","calls":[],"display":"loại trừ thư mục con"},
+  {"question":"Trong thư mục \"F:\\Hồ sơ mẫu\", có tập tin nào có kích thước vượt qua 9 byte không?","status":"completed","calls":[["large-files","F:\\Hồ sơ mẫu"]],"sizes":[10]},
+  {"question":"Lọc tập tin vượt 2,000 KiB tại folder \"F:\\Hồ sơ mẫu\".","status":"clarify","calls":[],"display":"ngưỡng"},
+  {"question":"Xem RAM và ổ F.","status":"partial","calls":[["ram"],["volume","F:"]],"responses":{"volume":"partial"},"evidence":["completed","unavailable"]},
+  {"question":"Đo ổ F và chỉ xóa thư mục Archive.","status":"rejected","calls":[]}
+]

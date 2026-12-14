@@ -1,0 +1,14 @@
+[
+  {"question":"Đo RAM, ổ C và ổ D","intent":"multi-system","operations":[["ram",{}],["volume",{"drive":"C:"}],["volume",{"drive":"D:"}]],"status":"completed"},
+  {"question":"Check memory and free space on drive F: and drive E:","intent":"multi-system","operations":[["ram",{}],["volume",{"drive":"F:"}],["volume",{"drive":"E:"}]],"status":"completed"},
+  {"question":"Đo RAM và tìm các tệp vượt 1,5 MiB trong thư mục \"E:\\Ảnh và ENOENT\"","intent":"multi-system","operations":[["ram",{}],["large-files",{"folder":"E:\\Ảnh và ENOENT","thresholdBytes":1572864}]],"status":"completed"},
+  {"question":"Loc tep lon hon 8 MB tren o F va xem RAM","intent":"multi-system","operations":[["large-files",{"folder":"F:\\","thresholdBytes":8000000}],["ram",{}]],"status":"completed"},
+  {"question":"RAM của Chrome và dung lượng ổ D","intent":"multi-system","operations":[["process-memory",{"name":"chrome"}],["volume",{"drive":"D:"}]],"status":"completed"},
+  {"question":"Do bo nho cua msedge.exe va o E","intent":"multi-system","operations":[["process-memory",{"name":"msedge"}],["volume",{"drive":"E:"}]],"status":"completed"},
+  {"question":"Đo RAM hoặc tiến trình","intent":"clarification","operations":[],"status":"clarify"},
+  {"question":"Check RAM or processes","intent":"clarification","operations":[],"status":"clarify"},
+  {"question":"Xem RAM, tiến trình và nhiệt độ GPU","intent":"clarification","operations":[],"status":"clarify"},
+  {"question":"Kiểm tra RAM và dung lượng thư mục D:\\ENOENT","intent":"multi-system","operations":[["ram",{}],["folder",{"folder":"D:\\ENOENT"}]],"status":"completed"},
+  {"question":"Đo RAM, RAM và ổ E, trừ RAM","intent":"multi-system","operations":[["volume",{"drive":"E:"}]],"excluded":["ram"],"status":"completed"},
+  {"question":"Dung lượng thư mục \"D:\\Kho và CPU\" và thư mục \"E:\\B\"","intent":"multi-system","operations":[["folder",{"folder":"D:\\Kho và CPU"}],["folder",{"folder":"E:\\B"}]],"status":"completed"}
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "health",
+    "ask": "Máy ì lúc đăng nhập, xem CPU, tiến trình và những ứng dụng khởi động cùng Windows.",
+    "required": [
+      "RAM",
+      "Startup Folder"
+    ],
+    "source": "Số đo"
+  },
+  {
+    "id": "disk",
+    "ask": "Đánh giá ổ đĩa và thư mục để mình cân nhắc giải phóng dung lượng.",
+    "next": "{desktop}",
+    "required": [
+      "AgentWindow.cs",
+      "còn trống"
+    ],
+    "source": "AgentWindow.cs"
+  },
+  {
+    "id": "environment",
+    "ask": "Máy này có môi trường Node, npm, Python, Git và Ollama thế nào?",
+    "required": [
+      "npm",
+      "Python",
+      "Ollama"
+    ],
+    "source": "Node.js 26"
+  },
+  {
+    "id": "native",
+    "ask": "Build dừng với ERR_DLOPEN_FAILED, exit code 1. Có thể kết luận do ABI chưa?",
+    "required": [
+      "ERR_DLOPEN_FAILED",
+      "giả thuyết",
+      "1"
+    ],
+    "source": "runtime.md#L"
+  },
+  {
+    "id": "memory",
+    "ask": "Tiếp tục việc lần trước về LamThạch.",
+    "required": [
+      "LamThạch",
+      "đối chiếu"
+    ],
+    "source": "phiên chiều"
+  },
+  {
+    "id": "missing",
+    "ask": "Xem dung lượng ổ và thư mục C:\\PA-missing-v310 để tìm chỗ trống.",
+    "required": [
+      "directory-unavailable",
+      "còn trống"
+    ],
+    "source": "còn trống"
+  },
+  {
+    "id": "ambiguous",
+    "ask": "Giúp mình kiểm tra với.",
+    "required": [
+      "?"
+    ],
+    "source": null
+  }
+]

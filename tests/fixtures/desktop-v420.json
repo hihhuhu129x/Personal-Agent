@@ -1,0 +1,268 @@
+{
+  "diagnose": {
+    "schemaVersion": 1,
+    "status": "completed",
+    "operatingSystem": {
+      "status": "ok",
+      "platform": "win32",
+      "type": "Windows_NT",
+      "release": "fixture",
+      "architecture": "x64"
+    },
+    "cpu": {
+      "status": "ok",
+      "model": "Fixture CPU",
+      "logicalProcessors": 8,
+      "sampleMs": 850,
+      "utilizationPercent": 87
+    },
+    "memory": {
+      "status": "ok",
+      "totalBytes": 17179869184,
+      "availableBytes": 4294967296,
+      "usedBytes": 12884901888,
+      "usedPercent": 75,
+      "availableDefinition": "windows-available-physical"
+    },
+    "disk": {
+      "status": "not-requested"
+    },
+    "findings": [
+      {
+        "code": "high-cpu-sample",
+        "metric": "cpu",
+        "thresholdPercent": 85,
+        "valuePercent": 87,
+        "cause": "unknown"
+      }
+    ],
+    "diagnostics": {
+      "elapsedMs": 850,
+      "nodePeakRssBytes": 1024,
+      "childProcessesStarted": 0
+    }
+  },
+  "processes": {
+    "schemaVersion": 1,
+    "kind": "pc-processes",
+    "status": "completed",
+    "logicalProcessors": 8,
+    "coverage": {
+      "observed": 2,
+      "new": 0,
+      "disappeared": 0,
+      "identityChanged": 0,
+      "invalidCounters": 0,
+      "sampleLimited": false
+    },
+    "limitations": [],
+    "topCpu": [
+      {
+        "pid": 101,
+        "name": "cpu-fixture",
+        "sampleMs": 850,
+        "cpuPercent": 42
+      },
+      {
+        "pid": 202,
+        "name": "ram-fixture",
+        "sampleMs": 850,
+        "cpuPercent": 7
+      }
+    ],
+    "topMemory": [
+      {
+        "pid": 202,
+        "name": "ram-fixture",
+        "workingSetBytes": 6442450944,
+        "privateWorkingSetBytes": 3221225472
+      },
+      {
+        "pid": 101,
+        "name": "cpu-fixture",
+        "workingSetBytes": 2147483648,
+        "privateWorkingSetBytes": 1073741824
+      }
+    ],
+    "checks": [],
+    "diagnostics": {
+      "elapsedMs": 850,
+      "childProcessesStarted": 1,
+      "nodePeakRssBytes": 1024
+    }
+  },
+  "checkup": {
+    "schemaVersion": 1,
+    "kind": "pc-checkup",
+    "status": "completed",
+    "cause": "unknown",
+    "scope": {
+      "folderRequested": false,
+      "appsRequested": false
+    },
+    "measurements": {
+      "system": {
+        "status": "completed",
+        "cpu": {
+          "status": "ok",
+          "model": "Fixture CPU",
+          "logicalProcessors": 8,
+          "sampleMs": 850,
+          "utilizationPercent": 87
+        },
+        "memory": {
+          "status": "ok",
+          "totalBytes": 17179869184,
+          "availableBytes": 4294967296,
+          "usedBytes": 12884901888,
+          "usedPercent": 75,
+          "availableDefinition": "windows-available-physical"
+        },
+        "timing": {
+          "cpuStartedMs": 0,
+          "memoryObservedMs": 850
+        },
+        "startedMs": 0.32270000000000465,
+        "finishedMs": 0.4096000000000046
+      },
+      "processes": {
+        "status": "completed",
+        "logicalProcessors": 8,
+        "coverage": {
+          "observed": 2,
+          "new": 0,
+          "disappeared": 0,
+          "identityChanged": 0,
+          "invalidCounters": 0,
+          "sampleLimited": false
+        },
+        "limitations": [],
+        "topCpu": [
+          {
+            "pid": 101,
+            "name": "cpu-fixture",
+            "sampleMs": 850,
+            "cpuPercent": 42
+          },
+          {
+            "pid": 202,
+            "name": "ram-fixture",
+            "sampleMs": 850,
+            "cpuPercent": 7
+          }
+        ],
+        "topMemory": [
+          {
+            "pid": 202,
+            "name": "ram-fixture",
+            "workingSetBytes": 6442450944,
+            "privateWorkingSetBytes": 3221225472
+          },
+          {
+            "pid": 101,
+            "name": "cpu-fixture",
+            "workingSetBytes": 2147483648,
+            "privateWorkingSetBytes": 1073741824
+          }
+        ],
+        "startedMs": 0.34320000000000306,
+        "finishedMs": 0.42660000000000053
+      },
+      "disk": {
+        "status": "not-requested",
+        "startedMs": null,
+        "finishedMs": null
+      },
+      "folder": {
+        "status": "not-requested",
+        "startedMs": null,
+        "finishedMs": null
+      },
+      "apps": {
+        "status": "not-requested",
+        "startedMs": null,
+        "finishedMs": null
+      }
+    },
+    "findings": [
+      {
+        "code": "high-cpu-sample",
+        "metric": "cpu",
+        "thresholdPercent": 85,
+        "valuePercent": 87,
+        "cause": "unknown",
+        "priority": "medium"
+      },
+      {
+        "code": "process-cpu-sample",
+        "priority": "medium",
+        "cause": "unknown",
+        "pid": 101,
+        "name": "cpu-fixture",
+        "valuePercent": 42,
+        "thresholdPercent": 20
+      },
+      {
+        "code": "process-private-working-set",
+        "priority": "medium",
+        "cause": "unknown",
+        "pid": 202,
+        "name": "ram-fixture",
+        "privateWorkingSetBytes": 3221225472,
+        "valuePercent": 18.75,
+        "thresholdPercent": 10
+      }
+    ],
+    "observations": [],
+    "nextSteps": [
+      {
+        "code": "repeat-system-cpu-sample"
+      },
+      {
+        "code": "resample-process-cpu",
+        "pid": 101
+      },
+      {
+        "code": "compare-process-private-memory-over-time",
+        "pid": 202
+      }
+    ],
+    "incomplete": [],
+    "triage": [
+      {
+        "finding": {
+          "code": "high-cpu-sample",
+          "metric": "cpu",
+          "thresholdPercent": 85,
+          "valuePercent": 87,
+          "cause": "unknown",
+          "priority": "medium"
+        },
+        "action": "repeat-system-cpu-sample"
+      },
+      {
+        "finding": {
+          "code": "process-private-working-set",
+          "priority": "medium",
+          "cause": "unknown",
+          "pid": 202,
+          "name": "ram-fixture",
+          "privateWorkingSetBytes": 3221225472,
+          "valuePercent": 18.75,
+          "thresholdPercent": 10
+        },
+        "action": "compare-process-private-memory-over-time"
+      }
+    ],
+    "limits": {
+      "deadlineMs": 12000,
+      "topProcesses": 3,
+      "topFiles": 5
+    },
+    "diagnostics": {
+      "elapsedMs": 0.8890000000000029,
+      "nodePeakRssBytes": 39129088,
+      "childProcessesStarted": 1
+    }
+  }
+}

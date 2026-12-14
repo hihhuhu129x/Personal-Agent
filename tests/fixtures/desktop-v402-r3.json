@@ -1,0 +1,25 @@
+{
+  "negative": [
+    { "id": "A01", "question": "Tiếp tục đọc dự án đi", "domain": "project" },
+    { "id": "A02", "question": "Tiếp tục phân tích dự án", "domain": "project" },
+    { "id": "A03", "question": "Tiếp tục kiểm tra repository", "domain": "project" },
+    { "id": "A04", "question": "Đọc lại dự án", "domain": "project" },
+    { "id": "A05", "question": "Xem lại dự án", "domain": "project" },
+    { "id": "A06", "question": "Tiếp tục", "domain": "task" },
+    { "id": "A07", "question": "Tiếp tục đọc repo đó", "domain": "project" },
+    { "id": "A08", "question": "Tiếp tục đọc dự án LamThạch", "domain": "project" }
+  ],
+  "contexts": ["empty", "note-keyword", "pc", "project", "expired", "tampered", "composite"],
+  "positive": [
+    { "question": "Nhắc lại ghi chú Lịch đọc sách", "tool": "memory", "query": "lich doc sach" },
+    { "question": "Nhớ lại dự án ĐồiThông giúp tôi", "tool": "memory", "query": "doi thong" },
+    { "question": "Xem lại dung lượng ổ D lần trước", "tool": "memory", "query": "dung luong o d" },
+    { "question": "Xem lại ghi chú kiểm tra CPU và RAM", "tool": "memory", "query": "kiem tra cpu va ram" },
+    { "question": "Tiếp tục kiểm tra CPU và RAM", "tool": "cpu-ram" },
+    { "question": "Lịch đọc sách", "tool": "memory", "query": "lich doc sach", "session": "note-keyword" },
+    { "question": "Terminal mặc định của tôi là gì?", "tool": "memory", "query": "terminal" },
+    { "question": "Tiếp tục việc lần trước về CPU LamNgọc", "tool": "memory", "query": "cpu lam ngoc" }
+  ],
+  "expected": { "status": "clarify", "memoryReads": 0, "taskReads": 0, "modelCalls": 0, "execution": 0 },
+  "markers": ["CanhSenR3Doc", "CanhSenR3NgoaiPhamVi", "CanhSenR3Khac"]
+}

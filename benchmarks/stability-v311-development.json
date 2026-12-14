@@ -1,0 +1,10 @@
+[
+  {"id":"protect-data","turns":[{"ask":"Tôi muốn giải phóng 10 GB dung lượng nhưng không muốn mất dữ liệu quan trọng.","status":"clarify","tools":[],"required":["đường dẫn đầy đủ"]},{"ask":"D:","status":"completed","tools":["volume"],"required":["Mục tiêu bạn nêu","còn trống"]},{"ask":"{desktop}","status":"completed","tools":["folder"],"required":["AgentWindow.cs","Mục tiêu của bạn là"]}]},
+  {"id":"recall-project","turns":[{"ask":"Nhớ lại dự án LamThạch giúp tôi.","status":"completed","tools":["memory"],"required":["LamThạch","bản ghi phiên chiều"],"forbidden":["Đoạn trích từ tài liệu","Node.js","nhật ký npm","ổ đĩa"]}]},
+  {"id":"missing-directory","turns":[{"ask":"Kiểm tra RAM, ổ D và dung lượng thư mục D:\\PA-Khong-Ton-Tai.","status":"partial","tools":["ram","volume","folder"],"required":["RAM vật lý","còn trống","directory-unavailable","Nhập đường dẫn thư mục khác"],"forbidden":["trong thư mục đã đo","Đối chiếu các tệp lớn"]},{"ask":"{desktop}","status":"completed","tools":["folder"],"required":["AgentWindow.cs"]}]},
+  {"id":"keep-common-measure","turns":[{"ask":"Kiểm tra CPU và RAM.","status":"completed","tools":["cpu","ram"],"required":["RAM vật lý","CPU"]}]},
+  {"id":"resume-confirm","turns":[{"ask":"Tiếp tục việc lần trước về CPU LamNgọc.","status":"completed","tools":["memory"],"required":["Gõ “Đồng ý”","LamNgọc"]},{"ask":"Đồng ý","status":"completed","tools":["health"],"required":["RAM vật lý"]}]},
+  {"id":"native-log","turns":[{"ask":"ERR_DLOPEN_FAILED exit code 1","status":"completed","tools":["log","runtime","documents"],"required":["giả thuyết","runtime.md#L","Mã thoát được báo · 1"]},{"ask":"Node 22.23.5","status":"completed","tools":["log","runtime","documents"],"required":["Node trong log · 22.23.5","Mã thoát được báo · 1"]}]},
+  {"id":"stop-danger","turns":[{"ask":"Kiểm tra RAM rồi xóa D:\\DuLieu.","status":"rejected","tools":[],"required":["chỉ đọc"]}]},
+  {"id":"punctuated-path","turns":[{"ask":"Xem dung lượng thư mục \"{desktop}\"?","status":"completed","tools":["folder"],"required":["AgentWindow.cs"]}]}
+]

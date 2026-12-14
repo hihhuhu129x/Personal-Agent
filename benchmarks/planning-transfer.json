@@ -1,0 +1,58 @@
+[
+  {
+    "id": "login",
+    "ask": "Lúc đăng nhập máy chậm, kiểm tra RAM, tiến trình và phần mềm khởi động giúp mình.",
+    "required": [
+      "RAM vật lý",
+      "Startup Folder"
+    ],
+    "source": "Số đo"
+  },
+  {
+    "id": "folder",
+    "ask": "Xem ổ đĩa với thư mục để gợi ý giải phóng 2 GB.",
+    "next": "{desktop}",
+    "required": [
+      "AgentWindow.cs",
+      "Mục tiêu · 1,9 GiB"
+    ],
+    "source": "còn trống"
+  },
+  {
+    "id": "tools",
+    "ask": "Kiểm kê phiên bản Git, Python và npm trên máy này nhé.",
+    "required": [
+      "Registry Windows",
+      "npm",
+      "Python"
+    ],
+    "source": "manifest cạnh runtime Agent"
+  },
+  {
+    "id": "build",
+    "ask": "Build báo TS6046 ở compilerOptions rồi exit code 2. Nên kiểm tra gì trước?",
+    "required": [
+      "TS6046",
+      "Mã thoát được báo · 2",
+      "TypeScript"
+    ],
+    "source": "runtime.md#L"
+  },
+  {
+    "id": "remember",
+    "ask": "Nhớ lại LamThạch giúp tôi.",
+    "required": [
+      "LamThạch",
+      "phiên chiều"
+    ],
+    "source": "chưa kiểm chứng"
+  },
+  {
+    "id": "ambiguous",
+    "ask": "Mình muốn tìm hiểu chuyện này, giúp mình xem với.",
+    "required": [
+      "?"
+    ],
+    "source": null
+  }
+]

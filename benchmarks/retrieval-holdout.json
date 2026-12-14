@@ -1,0 +1,14 @@
+[
+  { "id": "H1", "lesson": 0, "paraphrase": true, "query": "Bộ nối thay được rồi thì tầng nào chịu trách nhiệm chặn thao tác vượt quyền?" },
+  { "id": "H2", "lesson": 1, "paraphrase": true, "query": "Làm sao ngăn mô hình vội chốt khi còn thiếu dữ liệu kiểm chứng?" },
+  { "id": "H3", "lesson": 2, "paraphrase": true, "query": "Should a transient failure be retried if the user has aborted the operation?" },
+  { "id": "H4", "lesson": 3, "paraphrase": true, "query": "Fit supporting excerpts into the model input by shortening what gets sent." },
+  { "id": "H5", "lesson": 0, "paraphrase": true, "query": "Where should authorization and argument validation live if a model provider is replaced?" },
+  { "id": "H6", "lesson": 1, "paraphrase": true, "query": "Separate the measured totals from the model's account of what happened." },
+  { "id": "H7", "lesson": 2, "paraphrase": true, "query": "Lỗi nhất thời được gọi lại trong bao lâu nếu người vận hành đã ngắt?" },
+  { "id": "H8", "lesson": 3, "paraphrase": true, "query": "Gửi tài liệu tham khảo ngắn đến mô hình mà vẫn vừa cửa sổ đầu vào bằng cách nào?" },
+  { "id": "H9", "lesson": null, "query": "Is the scope of my telescope wide enough to resolve Saturn?" },
+  { "id": "H10", "lesson": null, "query": "Làm sao ghi chú hợp âm cho một bài hát guitar?" },
+  { "id": "H11", "lesson": null, "query": "Where do I cancel a restaurant reservation for six?" },
+  { "id": "H12", "lesson": null, "query": "Gạch lát nền nhà tắm cần bao nhiêu mẫu theo ngân sách?" }
+]
